@@ -1,0 +1,10 @@
+/vendor/
+/.idea/
+/composer.lock
+/tests/Feature/
+/tests/Unit/
+/tests/Pest.php
+/tests/TestCase.php
+/phpstan.neon
+/pint.json
+/phpunit.xml

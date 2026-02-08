@@ -1,0 +1,32 @@
+{
+    "version": "1.0.0",
+    "name": "nick/pico-csrf",
+    "autoload": {
+        "psr-4": {
+            "Nick\\PicoCsrf\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "nick",
+            "email": "nikolas.ricci3@gmail.com"
+        }
+    ],
+    "require": {
+        "php": "^8.4"
+    },
+    "require-dev": {
+        "pestphp/pest": "^4.3",
+        "laravel/pint": "^1.27",
+        "phpstan/phpstan": "^2.1"
+    },
+    "config": {
+        "allow-plugins": {
+            "pestphp/pest-plugin": true
+        }
+    },
+    "scripts": {
+        "reload": "@composer dump-autoload -o",
+        "pint": "./vendor/bin/pint"
+    }
+}
